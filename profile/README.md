@@ -3,14 +3,13 @@
 Independent developer building iOS apps and engineering tools.
 X: [@ykymarc](https://x.com/ykymarc)
 
-## Tunnalyst
+## Tunnalyst (in development)
 A visual workbench for SES (Subway Environment Simulation).
 Build a tunnel network on a node diagram, run SES, and view airflow
 and velocity results on the drawing and in 3D.
 
 - Platform: Windows 10/11
 - Website: https://tunnalyst.web.app
-- Download: https://github.com/tunnalyst/tunnalyst-releases
 
 ## iOS Apps
 - **EngiTools Pro**: Offline MEP calculator suite with 15 tools for pump head,
